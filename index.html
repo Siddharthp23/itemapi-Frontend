@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Item API Frontend</title>
+
+    <style>
+
+    body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background-color: #f4f6f8;
+        margin: 0;
+        padding: 40px;
+        display: flex;
+        justify-content: center;
+    }
+
+    /* Main container */
+    body > * {
+        max-width: 900px;
+        width: 100%;
+    }
+
+    h2 {
+        color: #333;
+        margin-top: 30px;
+        margin-bottom: 10px;
+    }
+
+    hr {
+        border: none;
+        border-top: 1px solid #ddd;
+        margin: 25px 0;
+    }
+
+    input {
+        margin: 5px 8px 10px 0;
+        padding: 10px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        outline: none;
+        transition: 0.2s;
+        font-size: 14px;
+    }
+
+    input:focus {
+        border-color: #007bff;
+        box-shadow: 0 0 5px rgba(0,123,255,0.2);
+    }
+
+    button {
+        padding: 10px 18px;
+        background-color: #007bff;
+        border: none;
+        color: white;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 14px;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background-color: #0056b3;
+    }
+
+    table {
+        margin-top: 20px;
+        border-collapse: collapse;
+        width: 100%;
+        background-color: white;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+
+    th {
+        background-color: #007bff;
+        color: white;
+        text-align: left;
+        padding: 12px;
+    }
+
+    td {
+        padding: 12px;
+        border-bottom: 1px solid #eee;
+    }
+
+    tr:hover {
+        background-color: #f2f8ff;
+    }
+
+</style>
+</head>
+
+<body>
+
+<h2>Add Item</h2>
+
+<input type="text" id="name" placeholder="Name">
+<input type="text" id="description" placeholder="Description">
+<input type="number" id="price" placeholder="Price">
+
+<button onclick="addItem()">Add Item</button>
+
+<hr>
+
+<h2>Search Item By ID</h2>
+
+<input type="text" id="searchId" placeholder="Enter Item ID">
+<button onclick="searchItem()">Search</button>
+
+<hr>
+
+<h2>All Items</h2>
+
+<button onclick="getItems()">Load Items</button>
+
+<table>
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Description</th>
+        <th>Price</th>
+    </tr>
+    </thead>
+    <tbody id="itemTable"></tbody>
+</table>
+
+<script src="app.js"></script>
+
+</body>
+</html>
